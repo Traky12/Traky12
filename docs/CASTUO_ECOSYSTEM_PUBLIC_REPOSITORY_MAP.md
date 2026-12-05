@@ -40,7 +40,7 @@ change its authority class.
 | Evidence Center | **Public** | What selected evidence is available publicly? | Public evidence index | An index or template is not a pilot or certification |
 | [castuo-evidence](https://github.com/Traky12/castuo-evidence) | **Public** | Which evidence units are public? | Selected evidence and bounded reproducibility artefacts | Claims remain scope-bound |
 | [castuo-e3-001](https://github.com/Traky12/castuo-e3-001) | **Public** | How can a bounded scenario be reproduced? | Public reproduction protocol | A protocol is not an independent result |
-| [Cast-o](https://github.com/Traky12/Cast-o) | **Candidate** | Which assurance checks can be reproduced? | Public validation and assurance tooling | A PASS is limited to its declared scope |
+| Cast-o (private repository) | **Candidate** | Which assurance checks can be reproduced? | Validation and assurance tooling (private repository) | A PASS is limited to its declared scope |
 | goldfish (private) | **Candidate** | How are recovery and assurance mechanisms explored? | Assurance, security and recovery workspace | Does not certify the private core |
 | [castuo-agro-edge](https://github.com/Traky12/castuo-agro-edge) | **Candidate** | Which Edge/IoT components are being evaluated? | Public Edge/IoT technical surface | Field and production claims remain unpromoted |
 | [castuo-offline-field-operations](https://github.com/Traky12/castuo-offline-field-operations) | **Candidate** | Which offline field workflow is being evaluated? | Public offline workflow experiments | Operational claims require field evidence |
@@ -100,5 +100,5 @@ a new dated verification.
 2. [Evidence Center](https://github.com/Traky12/Traky12/tree/main/evidence-center)
 3. [castuo-evidence](https://github.com/Traky12/castuo-evidence)
 4. [castuo-e3-001](https://github.com/Traky12/castuo-e3-001)
-5. [Cast-o](https://github.com/Traky12/Cast-o)
+5. Cast-o (private repository)
 6. [Public repository list](https://github.com/Traky12?tab=repositories)

@@ -22,7 +22,7 @@ party, so it is not presented as public evidence.
 
 | Date | Milestone | Public source | Boundary |
 |---|---|---|---|
-| 2026-05-12 | Assurance tooling surface published | [`Cast-o`](https://github.com/Traky12/Cast-o) | Scope-bound testing and assurance tooling; the repository states which parts are executable. Benchmarking remains a target |
+| 2026-05-12 | Assurance tooling surface published | Cast-o (private repository) | Scope-bound testing and assurance tooling; the repository states which parts are executable. Benchmarking remains a target |
 | 2026-05-16 | Edge / IoT public surface published | [`castuo-agro-edge`](https://github.com/Traky12/castuo-agro-edge) | Offline-first edge runtime; end-to-end federation remains a target |
 | 2026-08-02 | Public profile established | [`Traky12`](https://github.com/Traky12/Traky12) | Navigation and claim-boundary surface; it summarises and links, and decides nothing |
 | 2026-08-04 | Offline field operations surface published | [`castuo-offline-field-operations`](https://github.com/Traky12/castuo-offline-field-operations) | Local capability and prepared operational flows; Apache-2.0 |

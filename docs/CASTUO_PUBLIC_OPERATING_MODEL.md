@@ -18,7 +18,7 @@ El perfil `Traky12` es la puerta de entrada. Para inspeccionar CASTÚO-SYSTEM si
 | ¿Qué evidencia existe? | [`evidence-center/`](../evidence-center/) y el índice público del control plane |
 | ¿Cómo se gobierna el estado? | [`castuo-evolution`](https://github.com/Traky12/castuo-evolution) |
 | ¿Qué se implementa? | [`Castuo-system`](https://github.com/Traky12/Castuo-system) |
-| ¿Qué se valida? | [`Cast-o`](https://github.com/Traky12/Cast-o) |
+| ¿Qué se valida? | Cast-o (private repository) |
 | ¿Qué se asegura? | [`goldfish`](https://github.com/Traky12/goldfish) |
 | ¿Cómo se mantiene la continuidad? | [`castuo-agro-edge`](https://github.com/Traky12/castuo-agro-edge) y [`castuo-offline-field-operations`](https://github.com/Traky12/castuo-offline-field-operations) |
 
