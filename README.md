@@ -127,7 +127,7 @@ This is a **conceptual simulation**: sources, thresholds and queue timing are il
 | [e3bundle](https://github.com/Traky12/castuo-e3-001) | Offline SHA-256 manifest and Ed25519 signature verification | Alpha; integrity checks are not a truth claim, certification or production approval |
 | [castuo-agro-edge](https://github.com/Traky12/castuo-agro-edge) | Offline-first edge/IoT runtime experiments | Field validation is not claimed |
 | [castuo-evidence](https://github.com/Traky12/castuo-evidence) | Bounded public evidence package and replay material | Independent replay and human review remain pending |
-| [Cast-o](https://github.com/Traky12/Cast-o) | Software-assurance and testing tooling | Benchmarking is not evidenced; licensing remains under IP review |
+| Cast-o (private repository) | Software-assurance and testing tooling | Benchmarking is not evidenced; licensing remains under IP review |
 
 For the e3bundle onboarding sequence, adoption gates and the Starstruck visibility milestones, see the [public adoption roadmap](https://github.com/Traky12/castuo-e3-001/blob/main/docs/PUBLIC_ADOPTION_PLAN.md). The roadmap is a work plan, not evidence that its gates have passed.
 

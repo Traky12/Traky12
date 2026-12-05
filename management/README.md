@@ -8,7 +8,7 @@ Este directorio convierte el repositorio de perfil `Traky12` en el índice gesto
 |---|---|---|
 | Core | [`Castuo-system`](https://github.com/Traky12/Castuo-system) | Plataforma, dashboard y ejecución acotada |
 | Gobierno | [`castuo-evolution`](https://github.com/Traky12/castuo-evolution) | Vocabulario, gates, evidencia y promoción |
-| Assurance | [`Cast-o`](https://github.com/Traky12/Cast-o) | Tests, procedencia y release evidence |
+| Assurance | Cast-o (repositorio privado) | Tests, procedencia y release evidence |
 | Edge | [`castuo-agro-edge`](https://github.com/Traky12/castuo-agro-edge) | Buffer offline, gateway MQTT y evidencia de dispositivo |
 | Campo | [`castuo-offline-field-operations`](https://github.com/Traky12/castuo-offline-field-operations) | Flujo local, recuperación y exportación |
 | Perfil | `Traky12` | Mapa público, límites de claims e índice gestor |
