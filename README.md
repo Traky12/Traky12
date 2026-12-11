@@ -105,8 +105,13 @@ For dated evidence, unresolved gates and workflow history, see the [public statu
 
 ## Governed systems · how evidence moves
 
+**Choose how to view the diagram:** [static version (no motion)](assets/diagrams/castuo-governed-orchestration.motion-still.png) · [HD animation, 10 s loop](assets/diagrams/castuo-governed-orchestration.motion-hd.gif) · [original scalable SVG](assets/diagrams/castuo-governed-orchestration.svg). Reduced-motion selection depends on the GitHub client; click the image for the static version.
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/cast%C3%BAo-system-00b8493b8/"><img src="assets/diagrams/castuo-governed-orchestration.svg" alt="Conceptual governed flow: sources pass identity, provenance, integrity, permission and quality checks; simulated outputs abstain or become synthetic SHA-256-linked evidence. No live data or production claim." width="100%" /></a>
+  <a href="assets/diagrams/castuo-governed-orchestration.motion-still.png"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/diagrams/castuo-governed-orchestration.motion-still.png" />
+    <img src="assets/diagrams/castuo-governed-orchestration.motion-hd.gif" alt="Conceptual seven-stage governed flow; field readings rise through checks to a central brain, proposals or abstention descend to synthetic evidence. Open static version. No live data or production claim." width="100%" />
+  </picture></a>
 </p>
 <p align="center">
   <a href="https://github.com/Traky12">GitHub · @Traky12</a> ·
@@ -114,9 +119,13 @@ For dated evidence, unresolved gates and workflow history, see the [public statu
 </p>
 
 
+**Text equivalent — conceptual sequence:** 1. Capture six synthetic field inputs. 2. Evaluate identity, provenance, integrity, permissions and quality. 3. Normalise units and context. 4. Persist and reconcile offline records. 5. Apply rules or AI to propose or abstain. 6. Record a separate human decision where required. 7. Anchor synthetic SHA-256-linked evidence. The diagram does not show live processing, actual gate passes or automatic approval.
+
+**Verify the profile assets offline:** [motion guide and local checks](docs/VECTOR-MOTION.md). This is not a substitute for CI or independent review.
+
 **Explore the data:** [local interactive explorer](demos/governed-explorer/README.md): six synthetic cases, step-by-step checks, abstention reasons and JSON export. Download the HTML and open it in a browser; GitHub displays its source rather than executing it. The interface is in Spanish.
 
-<p align="center"><a href="assets/diagrams/castuo-governed-orchestration.es.preview.gif">Spanish animation preview · 10 s</a> · <a href="assets/diagrams/castuo-governed-orchestration.es.preview.mp4">Higher-definition video</a></p>
+<p align="center"><a href="assets/diagrams/castuo-governed-orchestration.es.motion-hd.gif">Spanish HD animation · 10 s</a> · <a href="assets/diagrams/castuo-governed-orchestration.es.preview.mp4">Earlier video preview (archive)</a></p>
 
 This is a **conceptual simulation**: sources, thresholds and queue timing are illustrative, not measurements or live integrations. It does not represent field validation, autonomous action or production readiness. Read the [scope and evidence questions](docs/GOVERNED-ORCHESTRATION.md) for detail.
 

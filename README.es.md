@@ -82,8 +82,13 @@ Consulta la [evidencia fechada, los bloqueos y el historial de workflows](docs/P
 
 ## Sistemas gobernados · cómo se mueve la evidencia
 
+**Elige cómo ver el diagrama:** [versión estática (sin movimiento)](assets/diagrams/castuo-governed-orchestration.es.motion-still.png) · [animación HD, bucle de 10 s](assets/diagrams/castuo-governed-orchestration.es.motion-hd.gif) · [SVG escalable original](assets/diagrams/castuo-governed-orchestration.es.svg). La selección de movimiento reducido depende del cliente de GitHub; pulsa la imagen para abrir la versión estática.
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/cast%C3%BAo-system-00b8493b8/"><img src="assets/diagrams/castuo-governed-orchestration.es.svg" alt="Flujo gobernado conceptual: las fuentes pasan controles de identidad, procedencia, integridad, permisos y calidad; las salidas simuladas se abstienen o se convierten en evidencia sintética enlazada con SHA-256. Sin datos en vivo ni claim de producción." width="100%" /></a>
+  <a href="assets/diagrams/castuo-governed-orchestration.es.motion-still.png"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/diagrams/castuo-governed-orchestration.es.motion-still.png" />
+    <img src="assets/diagrams/castuo-governed-orchestration.es.motion-hd.gif" alt="Flujo gobernado conceptual de siete etapas; las lecturas ascienden por los controles al cerebro central y las propuestas o abstenciones descienden hacia evidencia sintética. Abrir versión estática. Sin datos en vivo ni claim de producción." width="100%" />
+  </picture></a>
 </p>
 <p align="center">
   <a href="https://github.com/Traky12">GitHub · @Traky12</a> ·
@@ -91,9 +96,13 @@ Consulta la [evidencia fechada, los bloqueos y el historial de workflows](docs/P
 </p>
 
 
+**Equivalente textual — secuencia conceptual:** 1. Captura seis entradas de campo sintéticas. 2. Evalúa identidad, procedencia, integridad, permisos y calidad. 3. Normaliza unidades y contexto. 4. Persiste y reconcilia registros sin conexión. 5. Aplica reglas o IA para proponer o abstenerse. 6. Registra una decisión humana separada cuando corresponda. 7. Ancla evidencia sintética enlazada con SHA-256. El diagrama no muestra procesamiento en vivo, controles realmente superados ni aprobación automática.
+
+**Verifica los recursos del perfil sin conexión:** [guía de movimiento y controles locales](docs/VECTOR-MOTION.es.md). No sustituye CI ni revisión independiente.
+
 **Explora el dato:** [explorador interactivo local](demos/governed-explorer/README.md): seis casos sintéticos, controles paso a paso, motivos de abstención y exportación JSON. Descarga el HTML y ábrelo en el navegador; GitHub muestra su código, no lo ejecuta.
 
-<p align="center"><a href="assets/diagrams/castuo-governed-orchestration.es.preview.gif">Vista previa animada · 10 s</a> · <a href="assets/diagrams/castuo-governed-orchestration.es.preview.mp4">Vídeo con más definición</a></p>
+<p align="center"><a href="assets/diagrams/castuo-governed-orchestration.es.motion-hd.gif">Animación HD · 10 s</a> · <a href="assets/diagrams/castuo-governed-orchestration.es.preview.mp4">Vídeo anterior (archivo)</a></p>
 
 Es una **simulación conceptual**: las fuentes, los umbrales y la temporización de la cola son ilustrativos, no mediciones ni integraciones en vivo. No representa validación de campo, acción autónoma ni preparación para producción. Consulta el [alcance y las preguntas de evidencia](docs/GOVERNED-ORCHESTRATION.md).
 
