@@ -106,13 +106,18 @@ For dated evidence, unresolved gates and workflow history, see the [public statu
 ## Governed systems · how evidence moves
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/cast%C3%BAo-system-00b8493b8/"><img src="assets/diagrams/castuo-governed-orchestration.svg" alt="Conceptual governed flow: sources pass identity, provenance, integrity, permission and quality checks; simulated outputs abstain or become synthetic SHA-256-linked evidence. No live data or production claim." width="100%" /></a>
+  <a href="https://www.linkedin.com/in/cast%C3%BAo-system-00b8493b8/"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/diagrams/castuo-governed-orchestration.motion-still.png" />
+    <img src="assets/diagrams/castuo-governed-orchestration.motion-hd.gif" alt="Conceptual governed flow: sources pass identity, provenance, integrity, permission and quality checks; simulated outputs abstain or become synthetic SHA-256-linked evidence. No live data or production claim." width="100%" />
+  </picture></a>
 </p>
 <p align="center">
   <a href="https://github.com/Traky12">GitHub · @Traky12</a> ·
   <a href="https://www.linkedin.com/in/cast%C3%BAo-system-00b8493b8/">LinkedIn · CASTÚO-SYSTEM</a>
 </p>
 
+
+**Animated profile preview · 10 s loop:** [static version (no motion)](assets/diagrams/castuo-governed-orchestration.motion-still.png) · [original scalable SVG](assets/diagrams/castuo-governed-orchestration.svg). The moving packets and highlighted timeline are illustrative; reduced-motion selection depends on the GitHub client.
 
 **Explore the data:** [local interactive explorer](demos/governed-explorer/README.md): six synthetic cases, step-by-step checks, abstention reasons and JSON export. Download the HTML and open it in a browser; GitHub displays its source rather than executing it. The interface is in Spanish.
 

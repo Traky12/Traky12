@@ -83,13 +83,18 @@ Consulta la [evidencia fechada, los bloqueos y el historial de workflows](docs/P
 ## Sistemas gobernados · cómo se mueve la evidencia
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/cast%C3%BAo-system-00b8493b8/"><img src="assets/diagrams/castuo-governed-orchestration.es.svg" alt="Flujo gobernado conceptual: las fuentes pasan controles de identidad, procedencia, integridad, permisos y calidad; las salidas simuladas se abstienen o se convierten en evidencia sintética enlazada con SHA-256. Sin datos en vivo ni claim de producción." width="100%" /></a>
+  <a href="https://www.linkedin.com/in/cast%C3%BAo-system-00b8493b8/"><picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/diagrams/castuo-governed-orchestration.es.motion-still.png" />
+    <img src="assets/diagrams/castuo-governed-orchestration.es.motion-hd.gif" alt="Flujo gobernado conceptual: las fuentes pasan controles de identidad, procedencia, integridad, permisos y calidad; las salidas simuladas se abstienen o se convierten en evidencia sintética enlazada con SHA-256. Sin datos en vivo ni claim de producción." width="100%" />
+  </picture></a>
 </p>
 <p align="center">
   <a href="https://github.com/Traky12">GitHub · @Traky12</a> ·
   <a href="https://www.linkedin.com/in/cast%C3%BAo-system-00b8493b8/">LinkedIn · CASTÚO-SYSTEM</a>
 </p>
 
+
+**Vista animada del perfil · bucle de 10 s:** [versión estática (sin movimiento)](assets/diagrams/castuo-governed-orchestration.es.motion-still.png) · [SVG escalable original](assets/diagrams/castuo-governed-orchestration.es.svg). Las señales y la secuencia resaltada son ilustrativas; la selección de movimiento reducido depende del cliente de GitHub.
 
 **Explora el dato:** [explorador interactivo local](demos/governed-explorer/README.md): seis casos sintéticos, controles paso a paso, motivos de abstención y exportación JSON. Descarga el HTML y ábrelo en el navegador; GitHub muestra su código, no lo ejecuta.
 

@@ -7,7 +7,7 @@ El proyecto usa un movimiento más claro y vivo como ayuda de lectura: señales 
 ## Reproducción y vista estática
 
 - Los SVG son vectores autocontenidos; no requieren scripts, fuentes externas, hojas de estilo remotas ni dependencias en tiempo de ejecución.
-- El visor de imágenes de README de GitHub muestra la obra estática. Abre el SVG directamente en un navegador compatible para ver la animación CSS opcional.
+- Los README del perfil incrustan un GIF animado de 1280×800 (10 s, 10 fps), sin depender del CSS del SVG. El SVG fuente permanece intacto. Se ofrece PNG estático mediante picture para movimiento reducido y un enlace explícito; falta comprobar el soporte de la consulta de medios en el cliente GitHub.
 - Cada animación conserva una vista visual estable. El diagrama debe comunicar el flujo completo aunque la animación no esté disponible o esté desactivada.
 - `prefers-reduced-motion: reduce` desactiva el movimiento continuo. Las partículas y los trazos animados son solo señales visuales; no son mediciones.
 - Los logotipos fuente y sus derivados aprobados quedan fuera de la animación y no se modifican.
@@ -20,7 +20,7 @@ El proyecto usa un movimiento más claro y vivo como ayuda de lectura: señales 
 | e3bundle | Señales que recorren los cinco pasos de verificación | [Abrir SVG](https://raw.githubusercontent.com/Traky12/Traky12/main/assets/brand/e3bundle-flow.svg) |
 | Concepto agro-edge | Dos señales móviles en la red, pulsos más visibles en los nodos y brillo central respirando | [Abrir SVG](https://raw.githubusercontent.com/Traky12/Traky12/main/assets/brand/agro-edge-concept.svg) |
 | Soberanía del flujo gobernado | Señales por etapas, nodos de origen pulsantes y un pulso más visible en el destino | [Abrir SVG](https://raw.githubusercontent.com/Traky12/Traky12/main/assets/diagrams/governed-flow-sovereignty.svg) |
-| Orquestación gobernada | Flujo simulado existente desde campo hasta evidencia; GitHub muestra la vista estática | [Inglés](https://raw.githubusercontent.com/Traky12/Traky12/main/assets/diagrams/castuo-governed-orchestration.svg) · [Español](https://raw.githubusercontent.com/Traky12/Traky12/main/assets/diagrams/castuo-governed-orchestration.es.svg) |
+| Orquestación gobernada | GIF animado en README, PNG estático y SVG original | [Inglés](https://raw.githubusercontent.com/Traky12/Traky12/main/assets/diagrams/castuo-governed-orchestration.svg) · [Español](https://raw.githubusercontent.com/Traky12/Traky12/main/assets/diagrams/castuo-governed-orchestration.es.svg) |
 
 ## Revisión de cambios
 
