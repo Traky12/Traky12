@@ -5,11 +5,11 @@
   "files": [
     {
       "path": "README.es.md",
-      "sha256": "4c3896fcf69e70a9309460a3a20c9a0a9866120d5c1a76a57f7e668907957303"
+      "sha256": "fe9ebcff6c6da4bfc4932f4164732f03911669c2e2b779a33b769e691f09aaae"
     },
     {
       "path": "README.md",
-      "sha256": "435167217608daab2addc8c78cf4fb75cd23ca81ae388ee843584ca28cbdc03b"
+      "sha256": "e21b641f9d1cbbced144f44db9b0a16bf03ccf13e0fc705b9221d1b51dbfd7e0"
     },
     {
       "path": "assets/diagrams/castuo-governed-orchestration.es.motion-hd.gif",
@@ -40,5 +40,5 @@
       "sha256": "7961b622d2a75da974e410f98deb9611fd113dc9a07a9038e9b6bd897e31ca5c"
     }
   ],
-  "aggregate_sha256": "639e405f08e251740acbb922fee94b1d10417dc49cb7654e7b295fd123b9bbfb"
+  "aggregate_sha256": "e83413a222bbb476437435e9d2e94a62047b1251fc42c2147f68f8b7cff33453"
 }
