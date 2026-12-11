@@ -7,9 +7,9 @@ The project uses clearer, livelier motion as a reading aid: short signal packets
 ## Playback and static fallback
 
 - The SVG files remain self-contained vectors; no script, external font, remote stylesheet or runtime dependency is required.
-- The profile READMEs embed a 1280×800 animated GIF (10 s, 10 fps) rather than relying on CSS motion in an SVG image. The diagram source SVG remains unchanged. A static PNG is offered using a reduced-motion picture source and an explicit link; media-query support in the rendered GitHub client remains to be checked.
+- The profile READMEs embed a 1280×800 animated GIF (10 s, 10 fps) rather than relying on CSS motion in an SVG image. The diagram source SVG remains unchanged. A static PNG is offered using a reduced-motion picture source and an explicit link; the picture source was retained in GitHub Preview; actual preference switching remains to be checked.
 - Every animation has a stable visual fallback. The diagram must still communicate its full flow when animation is unavailable or disabled.
-- `prefers-reduced-motion: reduce` disables continuous motion. Moving particles and flowing dashes are cues only; they are not measurements.
+- The SVG CSS and README picture source request reduced motion when supported; the explicit PNG link is the fallback when a client does not honor that preference. Moving particles and flowing dashes are cues only; they are not measurements.
 - Logo source files and approved derivatives are excluded from animation and remain unmodified.
 
 ## Motion-ready artwork
@@ -25,3 +25,14 @@ The project uses clearer, livelier motion as a reading aid: short signal packets
 ## Change review
 
 When changing motion, review both the SVG as a still image and in a browser with animation enabled. Check readability at README display size, contrast, text wrapping and the reduced-motion preference. Keep English and Spanish diagram structure and timing aligned. Update this guide when a visual is added, removed or its cue changes.
+
+## Offline verification (no Actions required)
+
+From the repository root, with Python 3 and Pillow available, run:
+
+```bash
+python3 scripts/verify_profile_motion.py --self-test
+python3 scripts/verify_profile_motion.py
+```
+
+The verifier checks the [partial SHA-256 manifest](evidence/profile-motion-20261211-sha256.json), both README embed contracts, static PNGs and 100 distinct 100 ms GIF frames per language. It fails closed on missing, unexpected, duplicate, altered or symlinked manifest files. This is a bounded local artifact check, not CI, Gitleaks, independent review, signature verification or WCAG certification. For re-rendering, use `python3 scripts/render_profile_motion.py --output <new-local-directory>` with Pillow, svgpathtools, Inkscape and FFmpeg installed. Review new files and refresh the manifest before promotion; tool versions can change rendered bytes.

@@ -1,15 +1,15 @@
 {
   "scope": "profile-motion-only",
-  "file_count": 9,
+  "file_count": 10,
   "self_excluded": true,
   "files": [
     {
       "path": "README.es.md",
-      "sha256": "fe9ebcff6c6da4bfc4932f4164732f03911669c2e2b779a33b769e691f09aaae"
+      "sha256": "746ff8bb58a6cb59bdae74466958ac1d7d915a1c7cf35a504a08b16c5f51d9d7"
     },
     {
       "path": "README.md",
-      "sha256": "e21b641f9d1cbbced144f44db9b0a16bf03ccf13e0fc705b9221d1b51dbfd7e0"
+      "sha256": "9efb64aed4416e5d2b6c2e7c7307e4a00834f8e8b412a67cc8542f799fb52b5a"
     },
     {
       "path": "assets/diagrams/castuo-governed-orchestration.es.motion-hd.gif",
@@ -29,16 +29,20 @@
     },
     {
       "path": "docs/VECTOR-MOTION.es.md",
-      "sha256": "77c0944e01cf6bbbe5b867e33eaeaa4b0a1361101154b44efe8e12030fecdde0"
+      "sha256": "df5c1bb8cff83bd07599cc0a90f7cc42f5a474307801dc6848a194460a481d36"
     },
     {
       "path": "docs/VECTOR-MOTION.md",
-      "sha256": "c33f290ba2ad9a9c7903ef3cca2ab306240ec3031beb2a378d060026cc0b8ea6"
+      "sha256": "e5bb477b9d3c1b9df18bda11fc6d6f7c46546bd329c185b53cd13860c6d3af24"
     },
     {
       "path": "scripts/render_profile_motion.py",
       "sha256": "7961b622d2a75da974e410f98deb9611fd113dc9a07a9038e9b6bd897e31ca5c"
+    },
+    {
+      "path": "scripts/verify_profile_motion.py",
+      "sha256": "92009f4e52ba87ece48b72a06fef89743dc5343580460527966e45b487aeb83c"
     }
   ],
-  "aggregate_sha256": "e83413a222bbb476437435e9d2e94a62047b1251fc42c2147f68f8b7cff33453"
+  "aggregate_sha256": "abf282a1ff8772f64cf2041a8b803df724a1f31d5f921258faf4d50aea84a596"
 }

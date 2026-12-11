@@ -121,6 +121,8 @@ For dated evidence, unresolved gates and workflow history, see the [public statu
 
 **Text equivalent — conceptual sequence:** 1. Capture six synthetic field inputs. 2. Evaluate identity, provenance, integrity, permissions and quality. 3. Normalise units and context. 4. Persist and reconcile offline records. 5. Apply rules or AI to propose or abstain. 6. Record a separate human decision where required. 7. Anchor synthetic SHA-256-linked evidence. The diagram does not show live processing, actual gate passes or automatic approval.
 
+**Verify the profile assets offline:** [motion guide and local checks](docs/VECTOR-MOTION.md). This is not a substitute for CI or independent review.
+
 **Explore the data:** [local interactive explorer](demos/governed-explorer/README.md): six synthetic cases, step-by-step checks, abstention reasons and JSON export. Download the HTML and open it in a browser; GitHub displays its source rather than executing it. The interface is in Spanish.
 
 <p align="center"><a href="assets/diagrams/castuo-governed-orchestration.es.motion-hd.gif">Spanish HD animation · 10 s</a> · <a href="assets/diagrams/castuo-governed-orchestration.es.preview.mp4">Earlier video preview (archive)</a></p>

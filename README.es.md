@@ -98,6 +98,8 @@ Consulta la [evidencia fechada, los bloqueos y el historial de workflows](docs/P
 
 **Equivalente textual — secuencia conceptual:** 1. Captura seis entradas de campo sintéticas. 2. Evalúa identidad, procedencia, integridad, permisos y calidad. 3. Normaliza unidades y contexto. 4. Persiste y reconcilia registros sin conexión. 5. Aplica reglas o IA para proponer o abstenerse. 6. Registra una decisión humana separada cuando corresponda. 7. Ancla evidencia sintética enlazada con SHA-256. El diagrama no muestra procesamiento en vivo, controles realmente superados ni aprobación automática.
 
+**Verifica los recursos del perfil sin conexión:** [guía de movimiento y controles locales](docs/VECTOR-MOTION.es.md). No sustituye CI ni revisión independiente.
+
 **Explora el dato:** [explorador interactivo local](demos/governed-explorer/README.md): seis casos sintéticos, controles paso a paso, motivos de abstención y exportación JSON. Descarga el HTML y ábrelo en el navegador; GitHub muestra su código, no lo ejecuta.
 
 <p align="center"><a href="assets/diagrams/castuo-governed-orchestration.es.motion-hd.gif">Animación HD · 10 s</a> · <a href="assets/diagrams/castuo-governed-orchestration.es.preview.mp4">Vídeo anterior (archivo)</a></p>
