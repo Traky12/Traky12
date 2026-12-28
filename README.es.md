@@ -11,7 +11,7 @@
 <!-- CASTUO:BRAND:END -->
 
 <p align="center">
-  <strong>Arquitecto de sistemas · Ingeniero de evidencia · Gobernanza y aseguramiento de IA</strong><br />
+  <strong>Arquitecto de sistemas · Ingeniero de evidencia · Verificación y gobernanza documental</strong><br />
   Fundador y arquitecto principal de CASTÚO-SYSTEM™
 </p>
 
@@ -56,17 +56,11 @@
 
 El repositorio incluye dos paquetes de ejemplo sintéticos y firmados: [válido](https://github.com/Traky12/castuo-e3-001/tree/main/examples/bundles/valid) y [alterado](https://github.com/Traky12/castuo-e3-001/tree/main/examples/bundles/tampered). El ejemplo alterado cambia un valor de `data/readings.csv`.
 
-Después de seguir la configuración de **evaluación acotada del código fuente** descrita en el [README actual de e3bundle](https://github.com/Traky12/castuo-e3-001/blob/main/README.md#install), ejecuta desde la raíz del repositorio:
+> **Aviso de seguridad · 28/12/2026.** La alfa publicada `v0.1.3` precede a la corrección de alias Base64 no canónicos en los campos de clave pública y firma Ed25519. Una codificación alternativa podía hacer que la misma clave contase más de una vez para alcanzar un umbral de multifirma y producir un resultado `VERIFIED` incorrecto. No uses la CLI, la GitHub Action ni la imagen de contenedor `v0.1.3` para decisiones de umbral. La corrección está en `main`; `0.1.4` sigue siendo una candidata no publicada. El HEAD actual de `main` (`21c0a9faa49c60b3854bc99627b309e477e4fad9`) no devuelve entradas de estado CI ni ejecuciones de workflow en la consulta del repositorio; por tanto, no se recomienda fijar un build de código fuente todavía. Consulta el [aviso de seguridad en CHANGELOG.md](https://github.com/Traky12/castuo-e3-001/blob/main/CHANGELOG.md#security-advisory-affects-013).
 
-```console
-e3bundle verify examples/bundles/valid --min-signatures 2 --trusted-keys examples/bundles/trusted-keys.json --format text
-# Esperado: VERIFIED · salida 0
+La demo del navegador utiliza ejemplos sintéticos `v0.1.1`: permite revisar la interfaz, pero no verifica la corrección de alias Base64.
 
-e3bundle verify examples/bundles/tampered --min-signatures 2 --trusted-keys examples/bundles/trusted-keys.json --format text
-# Esperado: FAILED · hash mismatch en data/readings.csv · salida 1
-```
-
-La CLI `v0.1.3` es una versión **alfa**. Este recorrido sirve para una evaluación acotada, no constituye una recomendación general de instalación para producción. La demo del navegador ejecuta localmente ejemplos sintéticos `v0.1.1`: permite probar la interacción, pero no valida la CLI `v0.1.3`. Una verificación correcta de integridad o firma no demuestra que el contenido sea verdadero.
+Para reproducir los casos de manipulación de archivos, consulta el [tutorial en español](https://github.com/Traky12/castuo-e3-001/blob/main/docs/tutorial-dataset-tampering.es.md) o la [versión en inglés](https://github.com/Traky12/castuo-e3-001/blob/main/docs/tutorial-dataset-tampering.md). Son recorridos con datos sintéticos; no prueban la defensa frente a alias Base64 ni constituyen validación externa de campo.
 
 ## Estado público actual
 
@@ -91,13 +85,13 @@ Consulta la [evidencia fechada, los bloqueos y el historial de workflows](docs/P
 </p>
 
 
-**Explora el dato:** [explorador interactivo local](demos/governed-explorer/README.md): seis casos sintéticos, controles paso a paso, motivos de abstención y exportación JSON. Descarga el HTML y ábrelo en el navegador; GitHub muestra su código, no lo ejecuta.
+**Explora el dato:** [explorador interactivo local](demos/governed-explorer/README.md): seis casos sintéticos, controles paso a paso, motivos de abstención y exportación JSON. Descarga el HTML y ábrelo en el navegador; GitHub muestra su código, no lo ejecuta. El explorador interactivo está disponible solo en español.
 
-<p align="center"><a href="assets/diagrams/castuo-governed-orchestration.es.preview.gif">Vista previa animada · 10 s</a> · <a href="assets/diagrams/castuo-governed-orchestration.es.preview.mp4">Vídeo con más definición</a></p>
+<p align="center"><a href="assets/diagrams/castuo-governed-orchestration.es.svg">Diagrama estático (SVG)</a> · <a href="assets/diagrams/castuo-governed-orchestration.es.preview.mp4">Vídeo MP4 (reproducción con controles)</a></p>
 
 Es una **simulación conceptual**: las fuentes, los umbrales y la temporización de la cola son ilustrativos, no mediciones ni integraciones en vivo. No representa validación de campo, acción autónoma ni preparación para producción. Consulta el [alcance y las preguntas de evidencia](docs/GOVERNED-ORCHESTRATION.md).
 
-Trabajo seleccionado: [castuo-evidence](https://github.com/Traky12/castuo-evidence) · [castuo-agro-edge](https://github.com/Traky12/castuo-agro-edge) (experimentos edge/IoT; no se declara validación de campo) · Cast-o (repositorio privado) (herramientas de assurance; el benchmarking no está demostrado y la licencia sigue bajo revisión de propiedad intelectual).
+Trabajo seleccionado: [castuo-evidence](https://github.com/Traky12/castuo-evidence) · [castuo-agro-edge](https://github.com/Traky12/castuo-agro-edge) (experimentos edge/IoT; no se declara validación de campo) · [castuo-offline-field-operations](https://github.com/Traky12/castuo-offline-field-operations) (experimentos de flujo offline; no se declara validación de campo; la insignia del README indica AGPL-3.0 mientras que el fichero raíz `LICENSE` contiene Apache-2.0: discrepancia pendiente de reconciliación) · [castuo-geo-lab-](https://github.com/Traky12/castuo-geo-lab-) (laboratorio público de geoinformática agrícola y observación terrestre; sin producción ni integraciones autorizadas; no se verificó un fichero raíz `LICENSE`) · Cast-o (repositorio privado) (herramientas de assurance; el benchmarking no está demostrado y la licencia sigue bajo revisión de propiedad intelectual).
 
 ## No se declara
 
@@ -133,6 +127,4 @@ Para colaboración técnica, revisión independiente o conversaciones sobre pilo
   <a href="README.md">English version</a>
 </p>
 
-<p align="center">
-  <sub><code>Traky12</code> es el read-model público. La autoridad técnica canónica y las decisiones de promoción permanecen en el repositorio privado <code>Castuo-system</code>.</sub>
-</p>
+Última revisión: 28/12/2026.
