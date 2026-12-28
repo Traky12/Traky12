@@ -1,0 +1,31 @@
+{
+  "schema": "castuo.sha256-manifest.v1",
+  "scope": "pull_request_delta_only",
+  "repository": "Traky12/Traky12",
+  "pull_request": 106,
+  "source_base_commit": "4875bf0cda927a00f14289fc5344f13",
+  "source_refs": {
+    "main": "4875bf0cda927a00f14289fc5344f13",
+    "head_before_manifest": "a11bb7ba2546fd8385ce684a25c0cf776739f9c1"
+  },
+  "file_count": 3,
+  "global_sha256": "b321a7f95ded7eccdbb9aa751e423e615932c9bf4e4242aa934a7959bb6d5be2",
+  "algorithm": "SHA-256",
+  "aggregation": "SHA256(concat(sorted(relative UTF-8 path + NUL + file SHA256 lowercase hex + LF)))",
+  "self_excluded": true,
+  "promotion": "BLOCKED",
+  "files": [
+    {
+      "path": "README.es.md",
+      "sha256": "1de20e8ebac59bde86bdae2a08039a6b7c668475284d26a97b84344cde526837"
+    },
+    {
+      "path": "README.md",
+      "sha256": "9e93502b7c7321a4311bfdbb5d2b28ea8dd50ffc9d2e0f6932084cdc7edf4af9"
+    },
+    {
+      "path": "docs/CASTUO_ECOSYSTEM_PUBLIC_REPOSITORY_MAP.md",
+      "sha256": "a272f0055dc7a7c69e5a5a0a536fad864a35dc62a808c553d06462384197ebe2"
+    }
+  ]
+}
