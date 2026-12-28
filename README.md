@@ -7,7 +7,7 @@
 <!-- CASTUO:BRAND:END -->
 
 <p align="center">
-  <strong>Systems Architect · Evidence Engineer · AI Governance &amp; Assurance</strong><br />
+  <strong>Systems Architect · Evidence Engineer · Verification &amp; documentary governance</strong><br />
   Founder and lead architect of CASTÚO-SYSTEM™
 </p>
 
@@ -52,19 +52,11 @@
 
 The repository contains two synthetic signed example bundles: [valid](https://github.com/Traky12/castuo-e3-001/tree/main/examples/bundles/valid) and [tampered](https://github.com/Traky12/castuo-e3-001/tree/main/examples/bundles/tampered). The tampered example changes one value in `data/readings.csv`.
 
-After following the **bounded source-evaluation setup** in the [current e3bundle README](https://github.com/Traky12/castuo-e3-001/blob/main/README.md#install), run from the repository root:
+> **Security notice · 2026-12-28.** The published `v0.1.3` alpha predates the fix for non-canonical Base64 aliases in Ed25519 public-key and signature fields. An alternate encoding could let the same key count more than once toward a multi-signature threshold and produce a false `VERIFIED` result. Do not use the `v0.1.3` CLI, GitHub Action or container image for threshold decisions. The fix is present in `main`; `0.1.4` remains an unpublished candidate. The current `main` HEAD (`21c0a9faa49c60b3854bc99627b309e477e4fad9`) has no CI status entries or workflow-run records returned by the repository query, so no pinned source build is recommended here. See the [security advisory in CHANGELOG.md](https://github.com/Traky12/castuo-e3-001/blob/main/CHANGELOG.md#security-advisory-affects-013).
 
-```console
-e3bundle verify examples/bundles/valid --min-signatures 2 --trusted-keys examples/bundles/trusted-keys.json --format text
-# Expected: VERIFIED · exit 0
+The browser demo uses synthetic `v0.1.1` examples; it is a UI/reproduction aid, not verification of the Base64 fix.
 
-e3bundle verify examples/bundles/tampered --min-signatures 2 --trusted-keys examples/bundles/trusted-keys.json --format text
-# Expected: FAILED · hash mismatch in data/readings.csv · exit 1
-```
-
-The CLI release `v0.1.3` is an **alpha**. This source-level path is for bounded evaluation, not a general production-install recommendation. The browser demo runs synthetic `v0.1.1` examples locally; it is useful for trying the interaction, but does not validate the `v0.1.3` CLI.
-
-For a reproducible hands-on example, follow the [English dataset-tampering tutorial](https://github.com/Traky12/castuo-e3-001/blob/main/docs/tutorial-dataset-tampering.md) or the [Spanish guide](https://github.com/Traky12/castuo-e3-001/blob/main/docs/tutorial-dataset-tampering.es.md). It creates a synthetic signed dataset and shows how the verifier rejects edits, added files and missing files; it does not count as external field validation.
+For the file-tampering walkthrough, see the [English dataset-tampering tutorial](https://github.com/Traky12/castuo-e3-001/blob/main/docs/tutorial-dataset-tampering.md) or the [Spanish guide](https://github.com/Traky12/castuo-e3-001/blob/main/docs/tutorial-dataset-tampering.es.md). These tutorials use synthetic data and do not test Base64-alias handling or constitute external field validation.
 
 ## What VERIFIED means
 
@@ -114,22 +106,24 @@ For dated evidence, unresolved gates and workflow history, see the [public statu
 </p>
 
 
-**Explore the data:** [local interactive explorer](demos/governed-explorer/README.md): six synthetic cases, step-by-step checks, abstention reasons and JSON export. Download the HTML and open it in a browser; GitHub displays its source rather than executing it. The interface is in Spanish.
+**Explore the data:** [local interactive explorer](demos/governed-explorer/README.md): six synthetic cases, step-by-step checks, abstention reasons and JSON export. Download the HTML and open it in a browser; GitHub displays its source rather than executing it. The interactive explorer is currently available only in Spanish.
 
-<p align="center"><a href="assets/diagrams/castuo-governed-orchestration.es.preview.gif">Spanish animation preview · 10 s</a> · <a href="assets/diagrams/castuo-governed-orchestration.es.preview.mp4">Higher-definition video</a></p>
+<p align="center"><a href="assets/diagrams/castuo-governed-orchestration.svg">Static diagram (SVG)</a> · <a href="assets/diagrams/castuo-governed-orchestration.es.preview.mp4">Video (MP4; playback controls)</a></p>
 
 This is a **conceptual simulation**: sources, thresholds and queue timing are illustrative, not measurements or live integrations. It does not represent field validation, autonomous action or production readiness. Read the [scope and evidence questions](docs/GOVERNED-ORCHESTRATION.md) for detail.
 
-## Project map
+## Selected projects
 
 | Project | Purpose | Current boundary |
 |---|---|---|
 | [e3bundle](https://github.com/Traky12/castuo-e3-001) | Offline SHA-256 manifest and Ed25519 signature verification | Alpha; integrity checks are not a truth claim, certification or production approval |
 | [castuo-agro-edge](https://github.com/Traky12/castuo-agro-edge) | Offline-first edge/IoT runtime experiments | Field validation is not claimed |
 | [castuo-evidence](https://github.com/Traky12/castuo-evidence) | Bounded public evidence package and replay material | Independent replay and human review remain pending |
+| [castuo-offline-field-operations](https://github.com/Traky12/castuo-offline-field-operations) | Offline-first field workflow experiments | Field validation is not claimed; licence metadata conflicts between the README badge and root `LICENSE` and needs reconciliation |
+| [castuo-geo-lab-](https://github.com/Traky12/castuo-geo-lab-) | Agricultural geoinformatics, Earth observation and evidence lab | No production or authorised integrations; no root `LICENSE` was verified |
 | Cast-o (private repository) | Software-assurance and testing tooling | Benchmarking is not evidenced; licensing remains under IP review |
 
-For the e3bundle onboarding sequence, adoption gates and the Starstruck visibility milestones, see the [public adoption roadmap](https://github.com/Traky12/castuo-e3-001/blob/main/docs/PUBLIC_ADOPTION_PLAN.md). The roadmap is a work plan, not evidence that its gates have passed.
+For e3bundle onboarding, adoption gates and tester-first community work, see the [public adoption roadmap](https://github.com/Traky12/castuo-e3-001/blob/main/docs/PUBLIC_ADOPTION_PLAN.md). The roadmap is a work plan, not evidence that its gates have passed.
 
 ## Not Claimed
 
@@ -175,6 +169,4 @@ For technical collaboration, independent review or pilot discussions:
   <a href="README.es.md">Versión en español</a>
 </p>
 
-<p align="center">
-  <sub><code>Traky12</code> is the public read-model. Canonical technical state and promotion decisions remain in the private <code>Castuo-system</code> repository.</sub>
-</p>
+Last reviewed: 2026-12-28.
