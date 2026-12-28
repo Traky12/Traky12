@@ -1,8 +1,4 @@
-#  CASTÚO-SYSTEM™
-
-<p align="center">
-  <img src="assets/brand/profile-header.svg" alt="Ingeniería de sistemas basada en evidencia: trazabilidad, funcionamiento offline-first y aseguramiento" width="100%" />
-</p>
+# CASTÚO-SYSTEM™
 
 <!-- CASTUO:BRAND:START -->
 <p align="center">
@@ -16,21 +12,22 @@
 </p>
 
 <p align="center">
-  Diseño sistemas capaces de operar sin conexión que preservan la procedencia de los datos, las comprobaciones de integridad y límites explícitos para las decisiones asistidas por IA.
-</p>
-
-<p align="center">
   <strong>Ningún claim sin procedencia. Ningún claim externo sin evidencia reproducible.</strong>
 </p>
 
-<p align="center">
-  <a href="https://traky12.github.io/castuo-e3-001/">Probar la demo <em>(ejemplos sintéticos v0.1.1)</em></a> ·
-  <a href="https://github.com/Traky12/castuo-e3-001">Código de e3bundle</a> ·
-  <a href="https://github.com/Traky12/castuo-e3-001/labels/good%20first%20issue">Contribuir</a> ·
-  <a href="https://discord.gg/tgxmnmPPD">Comunidad</a>
-</p>
+## Resumen en 30 segundos
 
----
+CASTÚO-SYSTEM es un proyecto técnico precomercial que explora operaciones agrícolas offline-first, trazabilidad y gestión de evidencia cuando la conectividad es limitada. El núcleo privado sigue en consolidación técnica; este perfil es su read-model público.
+
+- **A quién se dirige:** equipos técnicos, agentes del sector agrícola y agroalimentario y entidades que evalúan infraestructura digital basada en evidencia.
+- **Qué se puede inspeccionar ahora:** [e3bundle v0.1.3](https://github.com/Traky12/castuo-e3-001/releases/tag/v0.1.3), una CLI pública con licencia MIT en versión **alfa**. El tag publicado apunta al commit `3f622a2cfd5cf1826d22d9266b542710d8b0faf1`.
+- **Prueba acotada:** consulta las [instrucciones de evaluación desde fuente](https://github.com/Traky12/castuo-e3-001#install) y los [ejemplos sintéticos válido y manipulado](https://github.com/Traky12/castuo-e3-001/tree/v0.1.3/examples/bundles).
+- **Qué demuestra el resultado:** que los archivos declarados coinciden con un manifiesto SHA-256 y que se satisface la política Ed25519 configurada frente a las claves de confianza suministradas. No demuestra la veracidad del contenido ni identifica independientemente a una persona u organización firmante.
+- **Límite de la demo web:** utiliza ejemplos sintéticos v0.1.1; no equivale a la CLI v0.1.3.
+- **No se declara:** validación de campo, despliegue productivo, certificación, clientes de pago, reproducción independiente ni autonomía de IA en producción.
+
+<details>
+<summary>Detalle técnico, mapa de proyectos, evidencia y contribución</summary>
 
 ## Qué construyo · consulta el trabajo
 
@@ -104,6 +101,8 @@ Trabajo seleccionado: [castuo-evidence](https://github.com/Traky12/castuo-eviden
 Un resultado `VERIFIED` significa que los archivos declarados coinciden con el manifiesto y se satisface la política de firmas configurada. No demuestra que el contenido sea verdadero ni establece de forma independiente la identidad real del firmante.
 
 No se declaran como alcanzadas la reproducción independiente, la validación de campo o producción, la certificación, la conformidad regulatoria, los clientes de pago, los ingresos recurrentes ni la autonomía de IA en producción. Capacidad no equivale a madurez: `DOCUMENTED ≠ IMPLEMENTED ≠ TESTED ≠ VALIDATED ≠ OPERATIONAL`.
+
+</details>
 
 ## Contribuir
 
