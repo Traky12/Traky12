@@ -1,4 +1,4 @@
-#  CASTÚO-SYSTEM™
+# CASTÚO-SYSTEM™
 
 <!-- CASTUO:BRAND:START -->
 <p align="center">
@@ -12,21 +12,22 @@
 </p>
 
 <p align="center">
-  I design offline-capable systems that preserve data provenance, integrity checks and explicit boundaries for AI-assisted decisions.
-</p>
-
-<p align="center">
   <strong>No claim without provenance. No external claim without reproducible evidence.</strong>
 </p>
 
-<p align="center">
-  <a href="https://traky12.github.io/castuo-e3-001/">Try the browser demo <em>(synthetic v0.1.1)</em></a> ·
-  <a href="https://github.com/Traky12/castuo-e3-001">e3bundle source</a> ·
-  <a href="https://github.com/Traky12/castuo-e3-001/labels/good%20first%20issue">Contribute</a> ·
-  <a href="https://discord.gg/tgxmnmPPD">Community</a>
-</p>
+## 30-second overview
 
----
+CASTÚO-SYSTEM is a pre-commercial technical project exploring offline-capable agricultural operations, traceability and evidence management under constrained connectivity. The private core remains in technical consolidation; this profile is its public read-model.
+
+- **Who it is for:** technical teams, agricultural and agri-food stakeholders, and organisations assessing evidence-oriented digital infrastructure.
+- **What you can inspect now:** [e3bundle v0.1.3](https://github.com/Traky12/castuo-e3-001/releases/tag/v0.1.3), a public MIT-licensed **alpha** CLI. The published tag points to source commit `3f622a2cfd5cf1826d22d9266b542710d8b0faf1`.
+- **Try:** the [bounded source-evaluation instructions](https://github.com/Traky12/castuo-e3-001#install) and [synthetic valid/tampered examples](https://github.com/Traky12/castuo-e3-001/tree/v0.1.3/examples/bundles).
+- **What the result demonstrates:** declared files match a SHA-256 manifest and the configured Ed25519 signature policy is satisfied against supplied trusted keys. It does **not** prove content truth or independently establish a signer's real-world identity.
+- **Browser demo boundary:** the browser demo uses synthetic v0.1.1 examples; it is not the v0.1.3 CLI.
+- **Not claimed:** field validation, production deployment, certification, paying customers, independent reproduction or autonomous AI operation.
+
+<details>
+<summary>Technical detail, project map, evidence and contribution guidance</summary>
 
 ## What I build · inspect the work
 
@@ -146,6 +147,8 @@ The following are not claimed:
 - Production readiness of the current alpha artefacts.
 
 Capability is not maturity: `DOCUMENTED ≠ IMPLEMENTED ≠ TESTED ≠ VALIDATED ≠ OPERATIONAL`.
+
+</details>
 
 ## Contribute
 
